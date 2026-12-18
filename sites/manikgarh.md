@@ -12,11 +12,11 @@ STATUS: Installation in progress, site offline. (From the OneDrive sheets, 2026-
 | Software | Old system (not in repo register) [confirm] |
 | Model | [fill in] |
 
-## Features (source: ASU (DMS says magnet 'Sent Mail'))
+## Features (source: DPC_MASTER_SHEET master tab for plate and magnet)
 | Feature | Status |
 |---|---|
 | Starting-point plate | COMPLETE |
-| Wheel magnets | COMPLETE |
+| Wheel magnets | Not installed: mail sent to client (DPC_MASTER_SHEET master tab) |
 | Wheel missing logic | PENDING |
 | Wheel skidding logic | PENDING |
 | Total wheel counter | PENDING |

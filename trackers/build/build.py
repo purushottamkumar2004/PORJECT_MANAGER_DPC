@@ -110,6 +110,21 @@ for i, site in enumerate(SITES):
     rr = r + 2 + i; t = f"'{site['tab']}'"
     put(cf, rr, 1, site["name"]); put(cf, rr, 2, f'=COUNTIF({t}!$B$4:$F$18,"*[fill in]*")+COUNTIF({t}!$D${STEP0}:$D${STEPN},"[fill in]")')
 
+# ---------- old sites hardware ----------
+oh = wb.create_sheet("OLD SITES HARDWARE", 2)
+oh["A1"] = "Old sites: starting point and magnets (the two global hardware gaps)"; oh["A1"].font = T
+oh["A2"] = "Source: DPC_MASTER_SHEET.xlsx, tab MASTER SHEET DDPC PROJECT DETAI (Plates Status, Magnet Status; blank = not installed), confirmed by Purushottam 2026-12-18 for the five sites without a starting point."
+oh["A2"].font = Font(name=AR, size=9, italic=True)
+header(oh, 4, ["Site", "Starting point", "Magnets", "Site-specific hardware issue"], [22, 16, 16, 60])
+for i, row in enumerate(OLD_HW):
+    for c, v in enumerate(row, 1): put(oh, 5 + i, c, v)
+e = 4 + len(OLD_HW)
+for key, col in [("YES", "C6EFCE"), ("NO", "FFC7CE")]:
+    oh.conditional_formatting.add(f"B5:C{e}", FormulaRule(formula=[f'LEFT(B5,{len(key)})="{key}"'], fill=PatternFill("solid", fgColor=col)))
+put(oh, e + 2, 1, "Starting point installed", NB); put(oh, e + 2, 2, f'=COUNTIF(B5:B{e},"YES")&" / "&COUNTA(A5:A{e})', NB)
+put(oh, e + 3, 1, "Magnets installed", NB); put(oh, e + 3, 2, f'=COUNTIF(C5:C{e},"YES")&" / "&COUNTA(A5:A{e})', NB)
+oh.freeze_panes = "A5"
+
 # ---------- Book 12 dispatch checklist template ----------
 from book12 import BOOK12
 dc = wb.create_sheet("DISPATCH CHECKLIST", 3)

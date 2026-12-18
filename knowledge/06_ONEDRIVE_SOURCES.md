@@ -6,7 +6,7 @@ Microsoft 365 connector; **never edit them** unless asked. As of 2026-12-18:
 | File | What it holds | Useful tabs |
 |---|---|---|
 | `DPC_ALL_SITES_UPDATE.xlsx` | latest status of every site (best single source) | NEW_SITES (view, plate, magnet, logics, remarks), OLD_SITES (plate, magnet, remarks) |
-| `DPC_MASTER_SHEET.xlsx` | team master workbook, 28 tabs | MASTER SHEET DDPC PROJECT DETAI (logic status per site), New_Site_Track, WHEEL_COUNT, CameraInfo, camera_config_details, MODEL_IMPROVEMENT, CURRENT__ISSUE, BAGHA_MEETING, DPC Tasks |
+| `DPC_MASTER_SHEET.xlsx` | team master workbook, 28 tabs; **its tab `MASTER SHEET DDPC PROJECT DETAI` (Plates Status, Magnet Status) is the reference for starting point and magnets at old sites** (blank = not installed). `DPC_ALL_SITES_UPDATE` OLD_SITES had these wrong for some sites | MASTER SHEET DDPC PROJECT DETAI (logic status per site), New_Site_Track, WHEEL_COUNT, CameraInfo, camera_config_details, MODEL_IMPROVEMENT, CURRENT__ISSUE, BAGHA_MEETING, DPC Tasks |
 | `MASTER SHEET DPC PROJECT DETAILS.xlsx` | older master (entries up to Dec 2025) | history only |
 | `Book 11.xlsx` | Rawan wheel-skidding logic timeline (Aug 2026) | Sheet1 |
 | `Book 12.xlsx` | 66-item pre-dispatch and site-acceptance checklist template | Sheet1 |

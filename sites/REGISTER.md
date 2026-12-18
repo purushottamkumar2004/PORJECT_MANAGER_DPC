@@ -43,3 +43,28 @@ Full per-step timeline for every site: `trackers/DPC_SITE_TRACKER.xlsx`.
 | [Vikram 1](vikram-1.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |
 | [Vikram 2](vikram-2.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |
 | [Vikram 3](vikram-3.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |
+
+## Old sites: starting point and magnets (as of 2026-12-18)
+The only two global hardware gaps at old sites. Source: `DPC_MASTER_SHEET.xlsx`, tab `MASTER SHEET DDPC PROJECT DETAI` (Plates Status, Magnet Status).
+
+| Site | Starting point | Magnets | Site-specific hardware issue |
+|---|---|---|---|
+| Tadipatri Line 1 | YES | YES | Left camera dust; frame drop (3 fps), cable to change |
+| Tadipatri Line 2 | YES | YES | - |
+| Tadipatri Line 3 | NO | NO | Left camera dust |
+| Tadipatri Line 4 | YES | YES | PLC alert 2026-12-15 to check (light/cleaning) |
+| Balaji | NO | NO | Object casts a shadow on the camera view (waiting for shutdown) |
+| Sewagram | NO | NO | - |
+| Narmada F705 | YES | NO | Cable data-transfer issue (3 fps), new cable requested |
+| Narmada F55 | YES | YES | Cable data-transfer issue (3 fps), new cable requested |
+| Dhar | YES | YES | Siemens S7 PLC (new software needs Modbus) |
+| Rawan | YES | YES | - |
+| Awarpur | NO | NO | Internet issue, mostly offline |
+| Pali | NO (mail sent) | NO (mail sent) | Waiting for shutdown |
+| Baga (Bagha) | YES | YES | - |
+| Kotputli | YES | NO | Offline, needs recharge |
+| Kukurdih Line 1 | YES | NO (pending) | - |
+| Kukurdih Line 2 | YES | NO (pending) | View not clear |
+| Bela | YES | NO (mail sent) | - |
+| Maihar | YES | YES | - |
+| Manikgarh | YES | NO (mail sent) | Site offline |

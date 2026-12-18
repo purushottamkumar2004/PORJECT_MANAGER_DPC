@@ -3,7 +3,7 @@ F = "[fill in]"
 SRC = {
  "REPO": "Repo PORJECT_MANAGER_DPC sites/ files (as of 2026-12-18)",
  "ASU": "OneDrive DPC_ALL_SITES_UPDATE.xlsx (last edited 2026-12-14)",
- "DMS": "OneDrive DPC_MASTER_SHEET.xlsx (last edited 2026-12-18)",
+ "DMS": "OneDrive DPC_MASTER_SHEET.xlsx (last edited 2026-12-18). Its tab MASTER SHEET DDPC PROJECT DETAI (Plates Status, Magnet Status) is the reference for starting point and magnets at old sites",
  "MSPD": "OneDrive MASTER SHEET DPC PROJECT DETAILS.xlsx (older; entries up to Dec 2025)",
  "B11": "OneDrive Book 11.xlsx (Rawan wheel skidding timeline, Aug 2026)",
  "B12": "OneDrive Book 12.xlsx (pre-dispatch / site acceptance checklist template)",
@@ -209,9 +209,9 @@ SITES = [
   steps=legacy(s(C, "", "", "ASU"), s(P, "Mail sent to client", "", "ASU"))),
  dict(tab="Manikgarh", name="Manikgarh", group="Old system", in_repo=False, status="Installation in progress, site offline", software=OLD_SW,
   cameras="FLIR BFLY-PGE-31S4C + FLIR BFS-PGE-31S4C", plc=F, wheels=F, model=F, server=F,
-  feats=dict(plate=C, magnet=C, wm=P, skid=P, counter=P, mail=P, pdf=P), fsrc="ASU (DMS says magnet 'Sent Mail')",
+  feats=dict(plate=C, magnet="Sent mail", wm=P, skid=P, counter=P, mail=P, pdf=P), fsrc="DMS master (plate/magnet), ASU",
   issues="Site offline; model not detecting nut-bolts (labelling in progress, Nov 17)", next="Get site online; finish model", updated="2026-12-14", src="ASU, DMS",
-  steps={0: s(IP, "Installation in progress (site offline)", "", "ASU"), 2: s(C, "", "", "ASU"), 3: s(C, "DMS master says 'Sent Mail'", "", "ASU"),
+  steps={0: s(IP, "Installation in progress (site offline)", "", "ASU"), 2: s(C, "", "", "ASU"), 3: s(P, "Not installed: mail sent to client (DMS master tab)", "", "DMS"),
          6: s(C, "141 images", "2026-11-17", "DMS MODEL_IMPROVEMENT"), 7: s(IP, "282 labels in progress", "2026-11-17", "DMS MODEL_IMPROVEMENT"),
          8: s(P, "nut_bolt not detecting", "", "DMS MODEL_IMPROVEMENT"), 9: s(P, "", "", "")}),
 ]
@@ -269,7 +269,7 @@ CONFLICTS = [
  ("Hirmi", "Stage", "Repo: one-click install v0.8 done 2026-11-30", "ASU: view IN PROCESS, everything else PENDING", "Sheet likely not updated"),
  ("Dhar 2", "View status", "ASU (14 Dec): COMPLETE", "DMS New_Site_Track: PENDING", "Confirm"),
  ("Pentnikota 1/2", "Remark", "ASU: 6 mm lens ordered 14/12/2026", "DMS: 'no status update' / 'hardware installation in progress'", "Used ASU"),
- ("Manikgarh", "Magnet", "ASU OLD_SITES: COMPLETE", "DMS master: Sent Mail", "Used ASU"),
+ ("Manikgarh", "Magnet", "ASU OLD_SITES: COMPLETE", "DMS master: Sent Mail", "Used DMS master (not installed)"),
  ("Tadipatri L3", "Cameras", "DMS CameraInfo: Basler + FLIR", "DMS camera_config: 2 x Basler with serials", "Camera may have been replaced; confirm"),
  ("Baga", "Distance between wheels", "DMS BAGHA_MEETING: 1260 mm (MOM)", "Same tab, parameters: 1200 mm", "Confirm"),
  ("Maihar", "Wheels per revolution", "Repo: 190", "OneDrive DPC_MAIHAR_DATA.xlsx shows 'TOTAL = 156' plate to plate (only a search preview was seen)", "Confirm"),
@@ -300,5 +300,29 @@ REMOTE = {
  "Nathdwara": "AD row 25", "Dala": "AD row 26", "Pentnikota 1": "AD row 28 (PINNOKOTA_1)",
  "GCW Gujarat": "AD row 29", "Rawan 2": "AD row 30", "Rajshree": "AD row 31", "Dhar 2": "AD row 32",
 }
-CONFLICTS.append(("Balaji, Sewagram, Awarpur", "Starting-point plate", "ASU OLD_SITES: COMPLETE", "Purushottam 2026-12-18: no starting point", "Used Purushottam; OneDrive sheet needs correcting"))
+CONFLICTS.append(("Balaji, Sewagram, Awarpur", "Starting-point plate", "ASU OLD_SITES: COMPLETE", "Purushottam 2026-12-18: no starting point", "DMS master tab agrees (plate blank); ASU OLD_SITES needs correcting"))
 CONFLICTS.append(("Manikgarh", "Remote access", "DMS ANYDESK: same AnyDesk ID as Bela", "DMS NOMACHINE: user name looks like Kotputli's", "Check before connecting"))
+
+# Old sites: starting point and magnets per DPC_MASTER_SHEET.xlsx tab "MASTER SHEET DDPC PROJECT DETAI"
+# (Plates Status / Magnet Status; blank = not installed), plus the site-specific hardware issue from the sheets.
+OLD_HW = [
+ ("Tadipatri Line 1", "YES", "YES", "Left camera dust; frame drop (3 fps), cable to change"),
+ ("Tadipatri Line 2", "YES", "YES", "-"),
+ ("Tadipatri Line 3", "NO", "NO", "Left camera dust"),
+ ("Tadipatri Line 4", "YES", "YES", "PLC alert 2026-12-15 to check (light/cleaning)"),
+ ("Balaji", "NO", "NO", "Object casts a shadow on the camera view (waiting for shutdown)"),
+ ("Sewagram", "NO", "NO", "-"),
+ ("Narmada F705", "YES", "NO", "Cable data-transfer issue (3 fps), new cable requested"),
+ ("Narmada F55", "YES", "YES", "Cable data-transfer issue (3 fps), new cable requested"),
+ ("Dhar", "YES", "YES", "Siemens S7 PLC (new software needs Modbus)"),
+ ("Rawan", "YES", "YES", "-"),
+ ("Awarpur", "NO", "NO", "Internet issue, mostly offline"),
+ ("Pali", "NO (mail sent)", "NO (mail sent)", "Waiting for shutdown"),
+ ("Baga (Bagha)", "YES", "YES", "-"),
+ ("Kotputli", "YES", "NO", "Offline, needs recharge"),
+ ("Kukurdih Line 1", "YES", "NO (pending)", "-"),
+ ("Kukurdih Line 2", "YES", "NO (pending)", "View not clear"),
+ ("Bela", "YES", "NO (mail sent)", "-"),
+ ("Maihar", "YES", "YES", "-"),
+ ("Manikgarh", "YES", "NO (mail sent)", "Site offline"),
+]
