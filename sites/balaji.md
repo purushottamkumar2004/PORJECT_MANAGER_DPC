@@ -17,3 +17,9 @@ STATUS: new-software install **paused at the Model step** (2026-12-05). The old 
 ## Open / next
 - Resume with v0.13: copy install.sh and make_kit.sh from v0.13, kit zip = model_final.pth + classes.json, run make_kit.sh, rename ~/.config/autostart/dpc-kiosk.desktop.off back, double-click Install DPC.
 - At the Cameras step stop DualFlirCam.py and LeftAlgorithm.py.
+
+## From the OneDrive sheets (2026-12-18)
+- OneDrive `WHEEL_COUNT`: 198 (marked Done). [confirm, then fill Wheels per revolution]
+- OneDrive: cameras 2 x FLIR Blackfly S BFS-PGE-23S3C; plate COMPLETE (wrong: no starting point, Purushottam 2026-12-18), magnets PENDING; object shadow on the view (mail sent, waiting for shutdown).
+- Remote access logins: OneDrive `DPC_MASTER_SHEET.xlsx`, AD row 5; NM row 4; WEB row 10 (see knowledge/06_ONEDRIVE_SOURCES.md). Not copied here.
+- 2026-12-18: no starting point (plate) installed (Purushottam).

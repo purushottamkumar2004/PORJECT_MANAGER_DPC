@@ -16,7 +16,10 @@ personal mail addresses).
 | `knowledge/03_SOFTWARE_AND_UI.md` | programs, checks and their thresholds, UI pages, alerts, updates, models |
 | `knowledge/04_TROUBLESHOOTING.md` | symptom -> cause -> first check |
 | `knowledge/05_NEW_SITE_CHECKLIST.md` | site data sheet, client requirements, install and acceptance |
+| `knowledge/06_ONEDRIVE_SOURCES.md` | the team's OneDrive sheets, where remote logins live (not here), how to rebuild the tracker |
 | `sites/REGISTER.md` | one line per site + links |
+| `trackers/DPC_PLATE_MAGNET_STATUS.xlsx` | shareable one-page plate and magnet status, old and new sites (built by `trackers/build/plate_magnet.py`) |
+| `trackers/DPC_SITE_TRACKER.xlsx` | every site's 13-step deployment timeline + summary (built by `trackers/build/`) |
 | `sites/<site>.md` | everything about one site: hardware, release, history, open issues |
 | `templates/mails/` | client mail templates |
 | `templates/SITE_CHAT_OPENER.md`, `templates/SITE_VISIT_REPORT.md` | chat opener, visit report |

@@ -16,3 +16,7 @@ STATUS: first real one-click install 2026-11-30 (v0.8); commissioning to finish;
 
 ## Open
 - Finish commissioning; update to v0.13; fill in hardware values.
+
+## From the OneDrive sheets (2026-12-18)
+- OneDrive `DPC_ALL_SITES_UPDATE` (2026-12-14) still shows view IN PROCESS, plate COMPLETE, magnets and all logics PENDING, expected final deployment 27/11/2026. [which is current?]
+- Remote access logins: OneDrive `DPC_MASTER_SHEET.xlsx`, AD row 27; NM row 21 (see knowledge/06_ONEDRIVE_SOURCES.md). Not copied here.
