@@ -30,3 +30,9 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 - Check the PLC alert of 2026-12-15; confirm light and cleaning work.
 - Decide when to switch alarm mails back on (client list kept in the site settings).
 - Remove the old desktop UI when the client is used to the new UI.
+
+## From the OneDrive sheets (2026-12-18)
+- OneDrive `camera_config_details` maps .102 = 24824427 and .103 = 24874775: that is the pre-correction mapping; this file is right (corrected 2026-11-04).
+- OneDrive `WHEEL_COUNT` says 'Tadipatri 291': probably Line 1, not this line (190). [confirm]
+- OneDrive sheets: plate, magnets and all logics COMPLETE, completed 02/11/2026. LEFT (CAM1) model retraining for missed nut-bolts (data of 2026-12-12 and 12-18).
+- Remote access logins: OneDrive `DPC_MASTER_SHEET.xlsx`, AD row 21; NM row 20 (see knowledge/06_ONEDRIVE_SOURCES.md). Not copied here.
