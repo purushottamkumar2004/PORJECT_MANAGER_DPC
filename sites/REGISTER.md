@@ -1,0 +1,12 @@
+# Site register (as of 2026-12-18)
+One line per site; details in `sites/<site>.md`. Update the line whenever a site changes.
+
+| Site | Status | Release | Cameras | PLC | Wheels/rev | Mail alarms | Open |
+|---|---|---|---|---|---|---|---|
+| [Tadipatri (line 4)](tadipatri.md) | running, new software | v0.13 (2026-12-15) | 2 x Basler | Modbus 192.168.1.5 | 190 | OFF since 2026-11-04 | PLC alert 2026-12-15 10:23 to check; mail alarms back on |
+| [Balaji](balaji.md) | install paused at model step (2026-12-05); old system running | - (target v0.13) | 2 x FLIR | [fill in] | [fill in] | old system | resume install |
+| [Hirmi](hirmi.md) | one-click install 2026-11-30 (v0.8); commissioning open | v0.8 | Basler + FLIR | [fill in] | [fill in] | [fill in] | finish commissioning, update |
+| [Dhar](dhar.md) | wizard setup 2026-11-15; running old software | - | 2 x FLIR BFS-PGE-23S3C | Siemens S7 (not supported yet) | [fill in] | old system | S7 support, commissioning |
+| [Narmada](narmada.md) | not installed: Ubuntu 20.04 | - | [fill in] | [fill in] | [fill in] | - | upgrade server to Ubuntu 22.04 |
+| [Maihar](maihar.md) | production on old software | legacy | 2 x FLIR | Modbus 192.168.2.5 | 190 | old system | migrate to new software |
+| [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
