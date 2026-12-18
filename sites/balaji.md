@@ -20,5 +20,6 @@ STATUS: new-software install **paused at the Model step** (2026-12-05). The old 
 
 ## From the OneDrive sheets (2026-12-18)
 - OneDrive `WHEEL_COUNT`: 198 (marked Done). [confirm, then fill Wheels per revolution]
-- OneDrive: cameras 2 x FLIR Blackfly S BFS-PGE-23S3C; plate COMPLETE, magnets PENDING; object shadow on the view (mail sent, waiting for shutdown).
+- OneDrive: cameras 2 x FLIR Blackfly S BFS-PGE-23S3C; plate COMPLETE (wrong: no starting point, Purushottam 2026-12-18), magnets PENDING; object shadow on the view (mail sent, waiting for shutdown).
 - Remote access logins: OneDrive `DPC_MASTER_SHEET.xlsx`, AD row 5; NM row 4; WEB row 10 (see knowledge/06_ONEDRIVE_SOURCES.md). Not copied here.
+- 2026-12-18: no starting point (plate) installed (Purushottam).

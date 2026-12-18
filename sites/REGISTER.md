@@ -4,7 +4,7 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | Site | Status | Release | Cameras | PLC | Wheels/rev | Mail alarms | Open |
 |---|---|---|---|---|---|---|---|
 | [Tadipatri (line 4)](tadipatri.md) | running, new software | v0.13 (2026-12-15) | 2 x Basler | Modbus 192.168.1.5 | 190 | OFF since 2026-11-04 | PLC alert 2026-12-15 10:23 to check; mail alarms back on |
-| [Balaji](balaji.md) | install paused at model step (2026-12-05); old system running | - (target v0.13) | 2 x FLIR | [fill in] | [fill in] | old system | resume install |
+| [Balaji](balaji.md) | install paused at model step (2026-12-05); old system running; no starting point | - (target v0.13) | 2 x FLIR | [fill in] | [fill in] | old system | resume install |
 | [Hirmi](hirmi.md) | one-click install 2026-11-30 (v0.8); commissioning open | v0.8 | Basler + FLIR | [fill in] | [fill in] | [fill in] | finish commissioning, update |
 | [Dhar](dhar.md) | wizard setup 2026-11-15; running old software | - | 2 x FLIR BFS-PGE-23S3C | Siemens S7 (not supported yet) | [fill in] | old system | S7 support, commissioning |
 | [Narmada (line [fill in])](narmada.md) | not installed: Ubuntu 20.04 | - | [fill in] | [fill in] | [fill in] | - | upgrade server to Ubuntu 22.04 |
@@ -22,9 +22,9 @@ Full per-step timeline for every site: `trackers/DPC_SITE_TRACKER.xlsx`.
 | [Tadipatri Line 1](tadipatri-line1.md) | Old system: Old system running | Old system | Basler acA2040-35gc + FLIR BFS-PGE-13Y3C | 192.168.2.5 | 291 | Clean left camera; change cable |
 | [Tadipatri Line 2](tadipatri-line2.md) | Old system: Old system running | Old system | 2 x FLIR BFS-PGE-31S4C | 192.168.4.2 | 304 | Finish wheel skidding logic; PDF report |
 | [Tadipatri Line 3](tadipatri-line3.md) | Old system: Old system running; no plate | Old system | Sheets differ: Basler acA1280-60gc + FLIR BFS-PGE-31S4C (CameraInfo) vs 2 x Basler 24865590 @192.168.4.200, 24492708 @192.168.2.12 (camera_config) | 192.168.4.5 | [fill in] | Plate and magnet installation at next shutdown |
-| [Sewagram](sewagram.md) | Old system: Old system running | Old system | FLIR BFLY-PGE-31S4C + FLIR BFS-PGE-31S4C | [fill in] | 149 | Magnet installation |
+| [Sewagram](sewagram.md) | Old system: Old system running | Old system | FLIR BFLY-PGE-31S4C + FLIR BFS-PGE-31S4C | [fill in] | 149 | No starting point: plate and magnet installation |
 | [Rawan](rawan.md) | Old system: Old system running; wheel skidding logic in progress | Old system | 2 x FLIR BFS-PGE-13Y3C | [fill in] | 462 | Finish wheel skidding logic (see Book 11 timeline below); retrain nut-bolt model |
-| [Awarpur](awarpur.md) | Old system: Old system running, mostly offline | Old system | 2 x FLIR BFS-PGE-23S3C | [fill in] | 270 | Fix connectivity; magnets |
+| [Awarpur](awarpur.md) | Old system: Old system running, mostly offline | Old system | 2 x FLIR BFS-PGE-23S3C | [fill in] | 270 | No starting point; fix connectivity, plate and magnets |
 | [Pali](pali.md) | Old system: Old system running; plate and magnet pending | Old system | 2 x FLIR BFS-PGE-13Y3C | [fill in] | 216 | Plate and magnet installation at shutdown |
 | [Kotputli](kotputli.md) | Old system: Old system running, offline (recharge needed) | Old system | 2 x Basler a2A2600-20gc | [fill in] | 344 | Get the site back online; magnets |
 | [Kukurdih Line 1](kukurdih-line1.md) | Old system: Old system running | Old system | 2 x FLIR BFS-PGE-13Y3C | [fill in] | 197 | Magnets |

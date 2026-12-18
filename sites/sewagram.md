@@ -15,7 +15,7 @@ STATUS: Old system running. (From the OneDrive sheets, 2026-12-18; not yet check
 ## Features (source: ASU, DMS)
 | Feature | Status |
 |---|---|
-| Starting-point plate | COMPLETE |
+| Starting-point plate | PENDING (no starting point, Purushottam 2026-12-18) |
 | Wheel magnets | PENDING |
 | Wheel missing logic | PENDING |
 | Wheel skidding logic | PENDING |
@@ -27,8 +27,9 @@ STATUS: Old system running. (From the OneDrive sheets, 2026-12-18; not yet check
 Logins are kept in OneDrive `DPC_MASTER_SHEET.xlsx`, not here: AD row 6; NM row 5; WEB row 11 (see knowledge/06_ONEDRIVE_SOURCES.md).
 
 ## Open
-- None open ('in good condition')
-- Next: Magnet installation
+- No starting point installed
+- Next: Starting-point plate and magnet installation
 
 ## History
 - 2026-12-18: file created from OneDrive sheets (ASU, DMS); timeline in `trackers/DPC_SITE_TRACKER.xlsx`, tab "Sewagram".
+- 2026-12-18: no starting point (plate) installed (Purushottam).

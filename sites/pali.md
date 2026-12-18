@@ -15,7 +15,7 @@ STATUS: Old system running; plate and magnet pending. (From the OneDrive sheets,
 ## Features (source: ASU, DMS)
 | Feature | Status |
 |---|---|
-| Starting-point plate | PENDING |
+| Starting-point plate | PENDING (no starting point, Purushottam 2026-12-18) |
 | Wheel magnets | PENDING |
 | Wheel missing logic | PENDING |
 | Wheel skidding logic | PENDING |
@@ -32,3 +32,4 @@ Logins are kept in OneDrive `DPC_MASTER_SHEET.xlsx`, not here: AD row 13; NM row
 
 ## History
 - 2026-12-18: file created from OneDrive sheets (ASU, DMS); timeline in `trackers/DPC_SITE_TRACKER.xlsx`, tab "Pali".
+- 2026-12-18: no starting point (plate) installed (Purushottam).
