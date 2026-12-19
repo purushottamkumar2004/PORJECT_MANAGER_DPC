@@ -15,7 +15,7 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 | Old system | old desktop UI still on the machine; old programs in ~/INSIGHTZZ/old |
 
 ## Software
-- Models: LEFT dpc_maskrcnn_left **2026.12.09** (switched 2026-12-11; same 12 classes, different order), RIGHT dpc_maskrcnn_right 2026.10.29.
+- Models: LEFT dpc_maskrcnn_left **2026.12.18** (switched 2026-12-19; 13 classes = the 12 before + wheel_disc, which no check uses; previous 2026.12.09), RIGHT dpc_maskrcnn_right 2026.10.29.
 - All four checks on. Auto-ROI learned 2026-11-06. Images kept about 20 h.
 
 ## History
@@ -24,6 +24,7 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 - 2026-12-05: v0.10. 2026-12-08: v0.11 (wheel frames tool working). 2026-12-11: LEFT model 2026.12.09.
 - 2026-12-14: v0.12 (inspection thresholds page). 2026-12-14: false nut-bolt missing on clips at the image edges (about 28,000 edge checks/day).
 - 2026-12-15: v0.13, edge clips no longer judged: 0 edge clips checked after the restart; accepted.
+- 2026-12-19: LEFT model 2026.12.18 (new class wheel_disc) switched, working.
 - 2026-12-15 10:23: alert "The PLC does not answer" (light/cleaning) - to check.
 
 ## Open
