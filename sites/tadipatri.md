@@ -24,10 +24,13 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 - 2026-12-05: v0.10. 2026-12-08: v0.11 (wheel frames tool working). 2026-12-11: LEFT model 2026.12.09.
 - 2026-12-14: v0.12 (inspection thresholds page). 2026-12-14: false nut-bolt missing on clips at the image edges (about 28,000 edge checks/day).
 - 2026-12-15: v0.13, edge clips no longer judged: 0 edge clips checked after the restart; accepted.
+- 2026-12-20: REAL missing nut-bolts confirmed from images on LEFT wheels 148, 57, 173 (re-confirmed by the system almost every revolution: 736 / 564 / 454 times on 2026-12-20). Also frequent: 58, 149, 100 (to check on site). Sporadic wheels (1-13 repeats/day) are likely false alarms. Client not yet informed (alarm mails are off).
 - 2026-12-19: LEFT model 2026.12.18 (new class wheel_disc) switched, working.
 - 2026-12-15 10:23: alert "The PLC does not answer" (light/cleaning) - to check.
 
 ## Open
+- Inform the client of the missing bolts on LEFT wheels 148, 57, 173 and ask for a check of 58, 149, 100 (our numbers may be 1-2 ahead of the physical count from the plate).
+- Confirm the real wheel count per revolution (system counts 199, configured 190).
 - Check the PLC alert of 2026-12-15; confirm light and cleaning work.
 - Decide when to switch alarm mails back on (client list kept in the site settings).
 - Remove the old desktop UI when the client is used to the new UI.
