@@ -30,7 +30,7 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 
 ## Open
 - Inform the client of the missing bolts on LEFT wheels 148, 57, 173 and ask for a check of 58, 149, 100 (our numbers may be 1-2 ahead of the physical count from the plate).
-- Confirm the real wheel count per revolution (system counts 199, configured 190).
+- Wheel count: the system counts 198 per revolution, stable (387 of 395 revolutions LEFT, 391 of 395 RIGHT over 3 days); configured 190. Confirm the physical count with the client (197 or 198: the first counted wheel is the one still in view at the plate), then set it.
 - Check the PLC alert of 2026-12-15; confirm light and cleaning work.
 - Decide when to switch alarm mails back on (client list kept in the site settings).
 - Remove the old desktop UI when the client is used to the new UI.
