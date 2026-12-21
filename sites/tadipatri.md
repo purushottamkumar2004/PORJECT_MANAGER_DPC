@@ -24,6 +24,7 @@ STATUS: running on the new software, release **v0.13** (2026-12-15). Mail alarms
 - 2026-12-05: v0.10. 2026-12-08: v0.11 (wheel frames tool working). 2026-12-11: LEFT model 2026.12.09.
 - 2026-12-14: v0.12 (inspection thresholds page). 2026-12-14: false nut-bolt missing on clips at the image edges (about 28,000 edge checks/day).
 - 2026-12-15: v0.13, edge clips no longer judged: 0 edge clips checked after the restart; accepted.
+- 2026-12-21: v0.16; LEFT bolt check Method = Per clip (finds the three real clips 57/148/173 every revolution). Developer decision: share of short frames raised to 40 % on LEFT (one record per clip per 24 h is enough; borderline clips at ~33 % such as 117/125 drop out; the real clip at 173 is still caught in most revolutions). First revolution after a restart labels wheels +1/+2 until F162 is live.
 - 2026-12-20: REAL missing nut-bolts confirmed from images on LEFT wheels 148, 57, 173 (re-confirmed by the system almost every revolution: 736 / 564 / 454 times on 2026-12-20). Also frequent: 58, 149, 100 (to check on site). Sporadic wheels (1-13 repeats/day) are likely false alarms. Client not yet informed (alarm mails are off).
 - 2026-12-19: LEFT model 2026.12.18 (new class wheel_disc) switched, working.
 - 2026-12-15 10:23: alert "The PLC does not answer" (light/cleaning) - to check.
