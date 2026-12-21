@@ -9,4 +9,5 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | [Dhar](dhar.md) | wizard setup 2026-11-15; running old software | - | 2 x FLIR BFS-PGE-23S3C | Siemens S7 (not supported yet) | [fill in] | old system | S7 support, commissioning |
 | [Narmada](narmada.md) | not installed: Ubuntu 20.04 | - | [fill in] | [fill in] | [fill in] | - | upgrade server to Ubuntu 22.04 |
 | [Maihar](maihar.md) | production on old software | legacy | 2 x FLIR | Modbus 192.168.2.5 | 190 | old system | migrate to new software |
+| [Rawan](rawan.md) | new install started 2026-12-21 | target v0.17 | [fill in] | [fill in] | [fill in] | [fill in] | kit, install, setup |
 | [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
