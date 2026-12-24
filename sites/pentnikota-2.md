@@ -1,6 +1,6 @@
 # Pentnikota 2
 ## Summary
-STATUS: view installation complete (2026-12-24); plate and magnets not installed. (OneDrive sheets + Purushottam; not yet checked on site.)
+STATUS: view, starting point, magnets and 6 mm lens complete (2026-12-24). (Purushottam; not yet checked on site.)
 
 ## Hardware
 | Item | Value |
@@ -15,8 +15,8 @@ STATUS: view installation complete (2026-12-24); plate and magnets not installed
 ## Features (source: ASU)
 | Feature | Status |
 |---|---|
-| Starting-point plate | PENDING |
-| Wheel magnets | PENDING |
+| Starting-point plate | COMPLETE (2026-12-24) |
+| Wheel magnets | COMPLETE (2026-12-24) |
 | Wheel missing logic | PENDING |
 | Wheel skidding logic | PENDING |
 | Total wheel counter | PENDING |
@@ -27,9 +27,10 @@ STATUS: view installation complete (2026-12-24); plate and magnets not installed
 Logins are kept in OneDrive `DPC_MASTER_SHEET.xlsx`, not here: not listed [fill in] (see knowledge/06_ONEDRIVE_SOURCES.md).
 
 ## Open
-- 6 mm lens required, ordered 14/12/2026 (DMS: hardware installation in progress)
-- Next: Fit 6 mm lens; plate and magnets
+- Hardware complete; next is PLC integration and data collection
+- Next: PLC integration and data collection
 
 ## History
 - 2026-12-18: file created from OneDrive sheets (ASU); timeline in `trackers/DPC_SITE_TRACKER.xlsx`, tab "Pentnikota 2".
 - 2026-12-24: view installation complete (Purushottam).
+- 2026-12-24: starting point, magnets and 6 mm lens installed (Purushottam).

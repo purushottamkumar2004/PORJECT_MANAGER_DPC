@@ -36,8 +36,8 @@ Full per-step timeline for every site: `trackers/DPC_SITE_TRACKER.xlsx`.
 | [Dhar 2](dhar-2.md) | New site rollout: Hardware installation in progress | [fill in] | [fill in] | [fill in] | [fill in] | Finish hardware installation |
 | [Rajshree](rajshree.md) | New site rollout: View setup complete | [fill in] | [fill in] | [fill in] | [fill in] | Get light register and remove net guard, then data collection |
 | [Aditya](aditya.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
-| [Pentnikota Cement 1](pentnikota-1.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish view |
-| [Pentnikota 2](pentnikota-2.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish hardware |
+| [Pentnikota Cement 1](pentnikota-1.md) | New site rollout: view, starting point, magnets, 6 mm lens complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | PLC integration and data collection |
+| [Pentnikota 2](pentnikota-2.md) | New site rollout: view, starting point, magnets, 6 mm lens complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | PLC integration and data collection |
 | [Nathdwara (line 1)](nathdwara.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
 | [Dala](dala.md) | New site rollout: Working on the view setup | [fill in] | [fill in] | [fill in] | [fill in] | Finish view setup |
 | [Vikram 1](vikram-1.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |
