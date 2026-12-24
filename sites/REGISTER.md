@@ -32,13 +32,13 @@ Full per-step timeline for every site: `trackers/DPC_SITE_TRACKER.xlsx`.
 | [Bela](bela.md) | Old system: Old system running | Old system | 2 x FLIR BFS-PGE-31S4C (3 fps) | [fill in] | [fill in] | Magnet installation; wheel skidding |
 | [Manikgarh](manikgarh.md) | Old system: Installation in progress, site offline | Old system | FLIR BFLY-PGE-31S4C + FLIR BFS-PGE-31S4C | [fill in] | [fill in] | Get site online; finish model |
 | [Gujarat (GCW)](gcw-gujarat.md) | New site rollout: Completed 02/11/2026; magnet installed 8/12/2026 | [fill in] | [fill in] | [fill in] | [fill in] | Wheel skidding logic |
-| [Rawan 2](rawan-2.md) | New site rollout: Hardware installation complete; net guard removed 8/12/26 | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
+| [Rawan 2](rawan-2.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
 | [Dhar 2](dhar-2.md) | New site rollout: Hardware installation in progress | [fill in] | [fill in] | [fill in] | [fill in] | Finish hardware installation |
 | [Rajshree](rajshree.md) | New site rollout: View setup complete | [fill in] | [fill in] | [fill in] | [fill in] | Get light register and remove net guard, then data collection |
-| [Aditya](aditya.md) | New site rollout: No status update | [fill in] | [fill in] | [fill in] | [fill in] | Get status from site |
-| [Pentnikota Cement 1](pentnikota-1.md) | New site rollout: 6 mm lens required, ordered 14/12/2026 | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish view |
-| [Pentnikota 2](pentnikota-2.md) | New site rollout: 6 mm lens required, ordered 14/12/2026 (DMS: hardware installation in progress) | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish hardware |
-| [Nathdwara](nathdwara.md) | New site rollout: No status update | [fill in] | [fill in] | [fill in] | [fill in] | Get status from site |
+| [Aditya](aditya.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
+| [Pentnikota Cement 1](pentnikota-1.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish view |
+| [Pentnikota 2](pentnikota-2.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Fit 6 mm lens, finish hardware |
+| [Nathdwara (line 1)](nathdwara.md) | New site rollout: view installation complete (2026-12-24) | [fill in] | [fill in] | [fill in] | [fill in] | Plate, magnets, data collection |
 | [Dala](dala.md) | New site rollout: Working on the view setup | [fill in] | [fill in] | [fill in] | [fill in] | Finish view setup |
 | [Vikram 1](vikram-1.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |
 | [Vikram 2](vikram-2.md) | New site rollout: Hardware setup location to be decided | [fill in] | [fill in] | [fill in] | [fill in] | Decide hardware location |

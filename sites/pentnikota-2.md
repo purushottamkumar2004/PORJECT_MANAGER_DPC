@@ -1,6 +1,6 @@
 # Pentnikota 2
 ## Summary
-STATUS: 6 mm lens required, ordered 14/12/2026 (DMS: hardware installation in progress). (From the OneDrive sheets, 2026-12-18; not yet checked on site.)
+STATUS: view installation complete (2026-12-24); plate and magnets not installed. (OneDrive sheets + Purushottam; not yet checked on site.)
 
 ## Hardware
 | Item | Value |
@@ -28,7 +28,8 @@ Logins are kept in OneDrive `DPC_MASTER_SHEET.xlsx`, not here: not listed [fill 
 
 ## Open
 - 6 mm lens required, ordered 14/12/2026 (DMS: hardware installation in progress)
-- Next: Fit 6 mm lens, finish hardware
+- Next: Fit 6 mm lens; plate and magnets
 
 ## History
 - 2026-12-18: file created from OneDrive sheets (ASU); timeline in `trackers/DPC_SITE_TRACKER.xlsx`, tab "Pentnikota 2".
+- 2026-12-24: view installation complete (Purushottam).

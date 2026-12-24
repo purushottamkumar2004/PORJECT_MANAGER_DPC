@@ -11,14 +11,14 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else "trackers/DPC_PLATE_MAGNET_STATUS.xl
 NEW = [
  ("Hirmi", "YES", "NO", "New software v0.8 installed 30 Nov; commissioning open"),
  ("Gujarat (GCW)", "YES", "YES", "Magnets installed 8/12/2026; completed 02/11/2026"),
- ("Rawan 2", "NO", "NO", "Hardware installed; net guard removed 8/12/2026"),
+ ("Rawan 2", "NO", "NO", "Hardware installed; view installation complete 24/12/2026"),
  ("Rajshree", "NO", "NO", "Yellow paint needed on the plate; light register and net guard removal pending"),
  ("Dhar 2", "NO", "NO", "Hardware installation in progress"),
- ("Pentnikota 1", "NO", "NO", "6 mm lens ordered 14/12/2026"),
- ("Pentnikota 2", "NO", "NO", "6 mm lens ordered 14/12/2026"),
+ ("Pentnikota 1", "NO", "NO", "View installation complete 24/12/2026; 6 mm lens ordered 14/12/2026"),
+ ("Pentnikota 2", "NO", "NO", "View installation complete 24/12/2026; 6 mm lens ordered 14/12/2026"),
  ("Dala", "NO", "NO", "Working on view setup"),
- ("Nathdwara", "NO", "NO", "No status update"),
- ("Aditya", "NO", "NO", "No status update"),
+ ("Nathdwara (line 1)", "NO", "NO", "Line 1 view installation complete 24/12/2026"),
+ ("Aditya", "NO", "NO", "View installation complete 24/12/2026"),
  ("Vikram 1", "NO", "NO", "Hardware location to be decided"),
  ("Vikram 2", "NO", "NO", "Hardware location to be decided"),
  ("Vikram 3", "NO", "NO", "Hardware location to be decided"),
@@ -28,7 +28,7 @@ H = Font(name=AR, bold=True, color="FFFFFF"); N = Font(name=AR, size=10); NB = F
 WR = Alignment(wrap_text=True, vertical="top")
 wb = Workbook(); ws = wb.active; ws.title = "Plate & Magnet"
 ws["A1"] = "DPC – Starting point (plate) and magnet status"; ws["A1"].font = Font(name=AR, bold=True, size=14)
-ws["A2"] = "As of 18 Dec 2026. Old sites: DPC master sheet (project details tab), confirmed by Purushottam. New sites: New_Site_Track / all-sites update (14 Dec)."
+ws["A2"] = "As of 24 Dec 2026. Old sites: DPC master sheet (project details tab), confirmed by Purushottam. New sites: New_Site_Track / all-sites update (14 Dec)."
 ws["A2"].font = Font(name=AR, size=9, italic=True)
 for col, w in zip("ABCDE", [7, 22, 16, 16, 62]): ws.column_dimensions[col].width = w
 
