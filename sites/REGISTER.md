@@ -11,3 +11,4 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | [Maihar](maihar.md) | production on old software | legacy | 2 x FLIR | Modbus 192.168.2.5 | 190 | old system | migrate to new software |
 | [Rawan](rawan.md) | on hold (2026-12-21) | target v0.17+ | [fill in] | [fill in] | [fill in] | [fill in] | label map decision (dusty_bucket_clip), dpc_defaults.json, install |
 | [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
+| [Aditya](aditya.md) | new, installation starting (2026-12-29) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | collect hardware/model/PLC facts, install |
