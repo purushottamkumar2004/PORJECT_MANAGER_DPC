@@ -5,7 +5,7 @@ STATUS: new site, installation starting (2026-12-29). Target release: latest tag
 ## Hardware
 | Item | Value |
 |---|---|
-| Server | [fill in: host, user (recommended: dpc), Ubuntu 22.04, disk, GPU model/memory] |
+| Server | host dpc-inspection-aditya-System-Product-Name, user dpc_inspection_aditya, Ubuntu 22.04.5, Python 3.10.12, 916 GB NVMe (WD Blue SN5100, 826 GB free); GPU [fill in: driver not answering on 2026-12-29]; server IP on the 192.168.1.x port enp7s0f1: 192.168.1.16; internet over ppp0 |
 | Cameras | [fill in: make (Basler / FLIR / iRayple), model, resolution, serials, IPs] |
 | PLC | [fill in: type (Modbus TCP / S7), IP, light/cleaning/conveyor registers] |
 | Wheels per revolution | [fill in: counted on site] |
@@ -17,6 +17,9 @@ STATUS: new site, installation starting (2026-12-29). Target release: latest tag
 
 ## History
 - 2026-12-29: installation planned.
+- 2026-12-29: pre-checks: Ubuntu, disk, MySQL, Firefox, pylon (pypylon) and Spinnaker (PySpin) OK; torch 2.5.1+cu121 and detectron2 0.6 import. NOT OK: nvidia-smi cannot reach the driver (CUDA False); git not found. MVviewer (iRayple) SDK, install kit, model and defaults file not on the machine; no old INSIGHTZZ folder.
 
 ## Open
+- Fix the NVIDIA driver (nvidia-smi fails), then install git.
+- Copy the install kit (installer, model, defaults file) to the server.
 - Collect the facts above before the install day.
