@@ -12,15 +12,15 @@ STATUS: new site, installation starting (2026-12-29). Target release: latest tag
 | Motion | [fill in: LEFT and RIGHT direction (rtl / ltr)] |
 | Plate | [fill in: installed yes/no; if no: cycle.reset_by wheel_count] |
 | Database | [fill in: new DB name] |
-| Model | [fill in: folder/version, class list, label map needed?, wheel_magnet / wheel_disc present?] |
+| Model | Mahir_Bella_Tadipatri_Combined_Model (found on the server; class file dated Dec11; 13 classes; wheel_magnet yes, wheel_disc no, no dusty classes; names match the software, no label map needed). Not trained on Aditya images as far as its name says: to be tested on site |
 | Mail | [fill in: sender type (Graph/SMTP), recipients; instant alarms on/off, daily report] |
 
 ## History
 - 2026-12-29: installation planned.
-- 2026-12-29: pre-checks: Ubuntu, disk, MySQL, Firefox, pylon (pypylon) and Spinnaker (PySpin) OK; torch 2.5.1+cu121 and detectron2 0.6 import. NOT OK: nvidia-smi cannot reach the driver (CUDA False); git not found. MVviewer (iRayple) SDK, install kit, model and defaults file not on the machine; no old INSIGHTZZ folder.
+- 2026-12-29: pre-checks: Ubuntu, disk, MySQL, Firefox, pylon (pypylon) and Spinnaker (PySpin) OK; torch 2.5.1+cu121 and detectron2 0.6 import. NOT OK: nvidia-smi cannot reach the driver (CUDA False); git installed later the same day (2.34.1). MVviewer (iRayple) SDK, install kit, model and defaults file not on the machine; no old INSIGHTZZ folder.
 
 ## Open
-- BLOCKER: the server does not see an NVIDIA card (driver 580.196.07 is built and fine). Check that the card is fitted, seated and powered. Then install git.
+- BLOCKER: the server does not see an NVIDIA card (driver 580.196.07 is built and fine). Check that the card is fitted, seated and powered.
 - Before handover: stop automatic driver/kernel updates (both were upgraded on 2026-12-22).
 - Copy the install kit (installer, model, defaults file) to the server.
 - Collect the facts above before the install day.
