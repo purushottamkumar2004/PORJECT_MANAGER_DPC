@@ -5,7 +5,7 @@ STATUS: new site, installation starting (2026-12-30). Target release: v0.24 (lat
 ## Hardware
 | Item | Value |
 |---|---|
-| Server | [fill in: host, user (recommended: dpc), GPU model/memory, disk, IPs] |
+| Server | HP Z2 Tower G9, host DPC-HP-Z2-Tower-G9-Workstation-Desktop-PC, user dpc_inspection_petnikota-2; eno1 192.168.1.10/24 (camera/PLC network range); internet through a USB dongle that works as a router (enxac0033aa9633, 192.168.100.100/24); GPU, disk [fill in] |
 | Cameras | [fill in: make (Basler / FLIR / iRayple), model, resolution, serials, IPs] |
 | PLC | [fill in: type (Modbus TCP / S7), IP, light/cleaning/conveyor registers] |
 | Wheels per revolution | [fill in: counted on site] |
@@ -17,6 +17,7 @@ STATUS: new site, installation starting (2026-12-30). Target release: v0.24 (lat
 
 ## History
 - 2026-12-30: installation planned. Site first recorded as Petnikota1, renamed Petnikota2 the same day (developer). This file was first created as a copy of aditya.md; Aditya's server, model, pre-check results and blocker were removed (not facts of this site).
+- 2026-12-30: internet works through the dongle (ping 8.8.8.8: 0 % loss, slow: 267-537 ms).
 
 ## Open
 - Pre-checks on the server (Ubuntu, GPU, disk, camera SDK, detectron2, MySQL).
