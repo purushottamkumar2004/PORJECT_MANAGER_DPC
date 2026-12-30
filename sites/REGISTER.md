@@ -12,3 +12,4 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | [Rawan](rawan.md) | on hold (2026-12-21) | target v0.17+ | [fill in] | [fill in] | [fill in] | [fill in] | label map decision (dusty_bucket_clip), dpc_defaults.json, install |
 | [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
 | [Aditya](aditya.md) | new, installation starting (2026-12-29) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | BLOCKED: no NVIDIA card visible to the server; then hardware/model/PLC facts, install |
+| [Petnikota1](petnikota1.md) | new, installation starting (2026-12-30) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | collect hardware/model/PLC facts, install |
