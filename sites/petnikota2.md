@@ -18,8 +18,8 @@ STATUS: new site, installation starting (2026-12-30). Target release: v0.24 (lat
 ## History
 - 2026-12-30: installation planned. Site first recorded as Petnikota1, renamed Petnikota2 the same day (developer). This file was first created as a copy of aditya.md; Aditya's server, model, pre-check results and blocker were removed (not facts of this site).
 - 2026-12-30: internet works through the dongle (ping 8.8.8.8: 0 % loss, slow: 267-537 ms).
-- 2026-12-30: pre-checks OK: GPU, disk, torch 2.5.1+cu121 with CUDA, detectron2 0.6 (pip package in ~/.local, not in ~/Documents/detectron2), MySQL, Firefox, git; no old INSIGHTZZ folder. NOT installed: any camera SDK (no pylon/pypylon, no Spinnaker/PySpin, no MVviewer).
+- 2026-12-30: pre-checks OK: GPU, disk, torch 2.5.1+cu121 with CUDA, detectron2 0.6 (pip package in ~/.local, not in ~/Documents/detectron2), MySQL, Firefox, git; no old INSIGHTZZ folder. pylon Viewer is installed (seen on the screen), but its Python part pypylon is missing; no Spinnaker/PySpin, no MVviewer.
 
 ## Open
-- Install the camera SDK for the camera make (the installer stops without one).
+- Install pypylon (the installer stops without a camera SDK in Python); confirm both cameras are Basler.
 - Collect the facts above before the install.
