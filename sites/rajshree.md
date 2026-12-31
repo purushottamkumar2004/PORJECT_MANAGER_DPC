@@ -35,3 +35,5 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 - RAM is 16 GB and 9.2 GB was in use before the install, swap full: the Files app (nautilus) alone held 3.7 GB; closed, 9.5 GB available now. Watch the memory in the first hour.
 - Skidding: shadow day with the angle method, then angle (model has wheel_disc and wheel_magnet).
 - Collect the remaining facts above: PLC, wheels per revolution, motion, plate, mail.
+- 2026-12-31: cycle reset_by wheel_count, total_wheel_count 231 (~20 wheels/min). Auto-ROI armed both sides (no roi.json yet).
+- 2026-12-31 18:22: client UI switched on (port 8090, was never enabled at install); workers.yaml regenerated (mail kept on); Supervisor restarted, 9 programs RUNNING. F193 opened: new installs get the client UI on by default.
