@@ -7,7 +7,7 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 |---|---|
 | Server | HP Z2 Tower G9, host conveyor-HP-Z2-Tower-G9-Workstation-Desktop-PC, user conveyor_inspection_rajshree; NVIDIA RTX 2000 Ada 16 GB (driver 580.173.02); 16 GB RAM; 938 GB NVMe, 599 GB free; Ubuntu 22.04.5, Python 3.10.12; eno1 192.168.1.121/24 (camera/PLC network range); second network enxac0033aa9633 192.168.8.100/24 (USB, probably internet) |
 | Cameras | 2 x Basler a2A2600-20gcBAS: serial 40746977 at 192.168.1.102, serial 41918128 at 192.168.1.201; [fill in: which is LEFT / RIGHT, resolution, exposure] |
-| PLC | [fill in: type (Modbus TCP / S7), IP, light/cleaning/conveyor registers] |
+| PLC | 192.168.1.5, port 502 (Modbus TCP) open, answers ping; registers [to confirm in the setup: standard light 4109, cleaning 4106, conveyor status 4098] |
 | Wheels per revolution | [fill in: counted on site] |
 | Motion | [fill in: LEFT and RIGHT direction (rtl / ltr)] |
 | Plate | [fill in: on the chain yes/no]. The model has no plate class, so cycle.reset_by must be wheel_count either way |
@@ -23,6 +23,7 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 - 2026-12-31: standard R101 FPN config OK, from the installed detectron2 package (~/.local); ~/Documents/detectron2 holds only the offline install files. The installer will warn "not in the standard place": harmless.
 - 2026-12-31: read-only GitHub token stored on the server; the code repository is readable (newest tag there: v0.24).
 - 2026-12-31: install kit v0.24 ready in Documents/dpc_install with the icon on the Desktop; no company defaults file (the installer asks for the DB password). Plan: recipients left empty at the install, so no mails go out until the mail is set up.
+- 2026-12-31: PLC reachable at the standard address, Modbus port open.
 
 ## Open
 - Right after Apply: set Cycle reset to Total wheel count (engineering UI, Settings > Site); with the default (plate) inspection would wait for ever, the model cannot see a plate.
