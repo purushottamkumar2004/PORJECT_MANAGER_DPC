@@ -13,4 +13,4 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
 | [Aditya](aditya.md) | new, installation starting (2026-12-29) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | BLOCKED: no NVIDIA card visible to the server; then hardware/model/PLC facts, install |
 | [Petnikota2](petnikota2.md) | new, installation starting (2026-12-30) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | collect hardware/model/PLC facts, install |
-| [Rajshree](rajshree.md) | new, installation starting (2026-12-31) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | collect hardware/model/PLC facts, install |
+| [Rajshree](rajshree.md) | new, pre-checks OK (2026-12-31), install next | target latest tag | 2 x Basler a2A2600-20gcBAS | [fill in] | [fill in] | [fill in] | PLC, wheel count, mail facts; model has no plate class (reset by wheel count); install |

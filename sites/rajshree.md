@@ -5,18 +5,23 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 ## Hardware
 | Item | Value |
 |---|---|
-| Server | [fill in: machine model, host, user (recommended: dpc), Ubuntu version, GPU model and memory, disk, network ports/IPs] |
-| Cameras | [fill in: make (Basler / FLIR / iRayple), model, resolution, serials, IPs] |
+| Server | HP Z2 Tower G9, host conveyor-HP-Z2-Tower-G9-Workstation-Desktop-PC, user conveyor_inspection_rajshree; NVIDIA RTX 2000 Ada 16 GB (driver 580.173.02); 16 GB RAM; 938 GB NVMe, 599 GB free; Ubuntu 22.04.5, Python 3.10.12; eno1 192.168.1.121/24 (camera/PLC network range); second network enxac0033aa9633 192.168.8.100/24 (USB, probably internet) |
+| Cameras | 2 x Basler a2A2600-20gcBAS: serial 40746977 at 192.168.1.102, serial 41918128 at 192.168.1.201; [fill in: which is LEFT / RIGHT, resolution, exposure] |
 | PLC | [fill in: type (Modbus TCP / S7), IP, light/cleaning/conveyor registers] |
 | Wheels per revolution | [fill in: counted on site] |
 | Motion | [fill in: LEFT and RIGHT direction (rtl / ltr)] |
-| Plate | [fill in: installed yes/no; if no: cycle.reset_by wheel_count] |
+| Plate | [fill in: on the chain yes/no]. The model has no plate class, so cycle.reset_by must be wheel_count either way |
 | Database | [fill in: new DB name] |
-| Model | [fill in: ready yes/no, name, classes, wheel_magnet / wheel_disc present, label map needed] |
+| Model | DEC_30_RAJSHREE_MODEL (12 classes: bottom_chain_bolt, wheel, bottom_chain_bolt_clip, half_wheel, bottom_chain, wheel_bolt, wheel_disc, wheel_magnet, nut_bolt, bucket_clip, half_bottom_chain, half_bucket_clip); wheel_magnet yes, wheel_disc yes, plate no, dusty classes no; names match the software, no label map needed |
 | Mail | [fill in: sender type (Graph/SMTP), recipients; instant alarms on/off, daily report] |
 
 ## History
 - 2026-12-31: installation planned. This file was first created as a copy of aditya.md; Aditya's server, model, pre-check results and blocker were removed (not facts of this site).
 
+- 2026-12-31: pre-checks OK: GPU, disk, torch 2.5.1+cu121 with CUDA, detectron2 0.6 (pip package in ~/.local; folder ~/Documents/detectron2 also there), pypylon, MySQL, Firefox, git; both cameras found; model zip intact. No PySpin (not needed: both cameras are Basler). mosquitto missing (the installer adds it). No old INSIGHTZZ folder, no install kit and no defaults file yet.
+
 ## Open
-- Collect the facts above and run the pre-checks (GPU first) before the install.
+- Right after Apply: set Cycle reset to Total wheel count (engineering UI, Settings > Site); with the default (plate) inspection would wait for ever, the model cannot see a plate.
+- RAM is 16 GB and 9.2 GB was in use before the install: find out by what, watch it in the first hour.
+- Skidding: shadow day with the angle method, then angle (model has wheel_disc and wheel_magnet).
+- Collect the remaining facts above: PLC, wheels per revolution, motion, plate, mail.
