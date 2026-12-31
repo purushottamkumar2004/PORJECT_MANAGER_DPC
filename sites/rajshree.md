@@ -22,6 +22,7 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 - 2026-12-31: model kit built: Documents/dpc_install/dpc_model.zip (model_final.pth + classes.json, 12 classes).
 - 2026-12-31: standard R101 FPN config OK, from the installed detectron2 package (~/.local); ~/Documents/detectron2 holds only the offline install files. The installer will warn "not in the standard place": harmless.
 - 2026-12-31: read-only GitHub token stored on the server; the code repository is readable (newest tag there: v0.24).
+- 2026-12-31: install kit v0.24 ready in Documents/dpc_install with the icon on the Desktop; no company defaults file (the installer asks for the DB password). Plan: recipients left empty at the install, so no mails go out until the mail is set up.
 
 ## Open
 - Right after Apply: set Cycle reset to Total wheel count (engineering UI, Settings > Site); with the default (plate) inspection would wait for ever, the model cannot see a plate.
