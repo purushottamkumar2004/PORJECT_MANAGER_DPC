@@ -11,7 +11,7 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 | Wheels per revolution | [fill in: counted on site] |
 | Motion | [fill in: LEFT and RIGHT direction (rtl / ltr)] |
 | Plate | [fill in: on the chain yes/no]. The model has no plate class, so cycle.reset_by must be wheel_count either way |
-| Database | [fill in: new DB name] |
+| Database | rajshree_db (new, created 2026-12-31) |
 | Model | DEC_30_RAJSHREE_MODEL (12 classes: bottom_chain_bolt, wheel, bottom_chain_bolt_clip, half_wheel, bottom_chain, wheel_bolt, wheel_disc, wheel_magnet, nut_bolt, bucket_clip, half_bottom_chain, half_bucket_clip); wheel_magnet yes, wheel_disc yes, plate no, dusty classes no; names match the software, no label map needed |
 | Mail | [fill in: sender type (Graph/SMTP), recipients; instant alarms on/off, daily report] |
 
@@ -24,10 +24,11 @@ STATUS: new site, installation starting (2026-12-31). Target release: v0.24 (lat
 - 2026-12-31: read-only GitHub token stored on the server; the code repository is readable (newest tag there: v0.24).
 - 2026-12-31: install kit v0.24 ready in Documents/dpc_install with the icon on the Desktop; no company defaults file (the installer asks for the DB password). Plan: recipients left empty at the install, so no mails go out until the mail is set up.
 - 2026-12-31: PLC reachable at the standard address, Modbus port open.
-- 2026-12-31: installer v0.24 stopped at the database step with an empty reason. Cause: the Python library pymysql is damaged on this server (its folder is there, its code is not); the MySQL password was not the problem. Repair: reinstall only pymysql.
+- 2026-12-31: installer v0.24 stopped at the database step with an empty reason. Cause: the Python library pymysql was damaged on this server (its __init__.py was there but without the connect function; how it got damaged is not known); the MySQL password was not the problem. Reinstalled only pymysql (1.2.4): works; the 8 other libraries checked are OK.
+- 2026-12-31: database rajshree_db created and seeded by hand with the installer's own script (MySQL 8.0.46).
 
 ## Open
-- Note for MASTER (INSTALLER): the library check in install.sh is only "import X", so an empty leftover pymysql folder passes as FOUND. db/bootstrap.py then ends with a Python error (module 'pymysql' has no attribute 'connect'), and the window shows no reason and asks for the MySQL password, which misleads. Expected: check that pymysql.connect exists (same idea for the other libraries) and show the last error line when the output is not JSON. Seen once, Rajshree 2026-12-31, v0.24.
+- Note for MASTER (INSTALLER): the library check in install.sh is only "import X", so a damaged pymysql (import works, no connect) passes as FOUND. db/bootstrap.py then ends with a Python error (module 'pymysql' has no attribute 'connect'), and the window shows no reason and asks for the MySQL password, which misleads. Expected: check that pymysql.connect exists (same idea for the other libraries) and show the last error line when the output is not JSON. Seen once, Rajshree 2026-12-31, v0.24.
 - Right after Apply: set Cycle reset to Total wheel count (engineering UI, Settings > Site); with the default (plate) inspection would wait for ever, the model cannot see a plate.
 - RAM is 16 GB and 9.2 GB was in use before the install, swap full: the Files app (nautilus) alone held 3.7 GB; closed, 9.5 GB available now. Watch the memory in the first hour.
 - Skidding: shadow day with the angle method, then angle (model has wheel_disc and wheel_magnet).
