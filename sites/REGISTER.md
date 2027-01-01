@@ -11,6 +11,6 @@ One line per site; details in `sites/<site>.md`. Update the line whenever a site
 | [Maihar](maihar.md) | production on old software | legacy | 2 x FLIR | Modbus 192.168.2.5 | 190 | old system | migrate to new software |
 | [Rawan](rawan.md) | on hold (2026-12-21) | target v0.17+ | [fill in] | [fill in] | [fill in] | [fill in] | label map decision (dusty_bucket_clip), dpc_defaults.json, install |
 | [Baga](baga.md) | old software, custom mail variant | legacy | [fill in] | [fill in] | [fill in] | custom | collect details |
-| [Aditya](aditya.md) | new, installation starting (2026-12-29) | target latest tag | [fill in] | [fill in] | [fill in] | [fill in] | BLOCKED: no NVIDIA card visible to the server; then hardware/model/PLC facts, install |
+| [Aditya](aditya.md) | not installed, BLOCKED: no NVIDIA card in the server (checked 2026-12-29) | - (kit v0.24 ready) | not recorded | not recorded | not recorded | not set | open the case / fit the GPU; camera, PLC and wheel facts; confirm the model; install |
 | [Petnikota2](petnikota2.md) | new, server pre-checks OK (2026-12-30), not installed | - (target v0.24) | [fill in] (Basler expected, not confirmed) | [fill in] | [fill in] | not installed | slow internet; pypylon missing; camera, PLC, wheel count, model and mail facts; install |
 | [Rajshree](rajshree.md) | new, pre-checks OK (2026-12-31), install next | target latest tag | 2 x Basler a2A2600-20gcBAS | Modbus 192.168.1.5 | [fill in] | [fill in] | wheel count, mail facts; model has no plate class (reset by wheel count); install |
