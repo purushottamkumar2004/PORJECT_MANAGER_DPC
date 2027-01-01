@@ -60,11 +60,12 @@ STATUS (2027-01-01): installed on 2026-12-31 and running, release **v0.24**; com
 - 2027-01-01 14:54, 15:12, 15:37, 15:39, 15:57: RIGHT inspection started again (reasons not recorded); each start begins at wheel 1.
 - 2027-01-01 15:56: RIGHT bolt check: 190 "bolt missing" rows on 190 different wheels, all after 15:00; LEFT 0. The newest 25 rows were marked as mailed. The clip rule would alarm too (2,003 log lines), so method clip does not help. Auto-ROI is not the cause (RIGHT nut_bolt: 8,606 inside, 0 outside). In all 8 logged clip passages (wheels 88-96) the same clip shows 2 bolts in at least one frame and 0 or 1 in most others. Bolts found / expected from the clips seen: RIGHT 0.62, LEFT 0.72 (0.58 and 0.70 on 2026-12-31; clips at the image edge are included).
 - 2027-01-01 16:21: this chat became the site master; file brought up to date.
+- 2027-01-01, before 16:26: mail program stopped by the developer (as told; no output seen). It starts again at the next service restart unless the alarms are switched off in the settings.
 
 ## Open
 | What | Who | When |
 |---|---|---|
-| Stop the mail program, then switch instant alarms off in the settings before it is started again (proposed 2027-01-01, not confirmed) | Developer | now |
+| Switch instant alarms off in the settings before the mail program is started again | Developer | now |
 | Say who received the false alarm mails (developer only, or the client too); if the client did, send a short explanation | Developer, then SITE-rajshree | now |
 | RIGHT bolt check: switch off until the model is better (proposed 2027-01-01, not confirmed) | Developer | now |
 | Save RIGHT images for training (raw images are kept only 12 h); send right_defect, right_raw and left_raw pictures for the quality check (light, focus, exposure) | Developer | now |
