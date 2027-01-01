@@ -15,10 +15,14 @@ Here I need help with: client mails and reports, site visits, hardware and insta
 commissioning, false-alarm investigations, what to ask the client's team, and tracking every site.
 
 ## 2. Chats
-- **SITES-MASTER**: knows every site. Keeps `sites/REGISTER.md` and the site files current, compares
-  sites, plans visits and installs, writes the opener for a new site chat.
-- **SITE-<name>** (SITE-tadipatri, SITE-balaji, ...): one chat per site for its daily work. It starts from
-  `sites/<name>.md` and the opener I paste.
+- **SITE-<name>** (SITE-hirmi, SITE-rajshree, ...): one chat per site, started as that site's
+  installation chat and from then on **the master for that site** (rule since 2027-01-01). It alone
+  keeps that site's documentation: `sites/<name>.md` (facts, history, open items) and the site's
+  line in `sites/REGISTER.md`, committed after every change. It starts from `sites/<name>.md` and
+  the opener I paste. Code bugs go to the DPC MASTER chat as a short note.
+- **SITES-MASTER**: knows every site. Compares sites, plans visits and installs, writes the opener
+  for a new site chat (every opener includes the site-master rule above). It does not rewrite a
+  site's file; it only keeps the REGISTER table format and fixes a line when the site chat asks.
 The role comes from the first message. If it is missing, ask which role this chat is.
 
 ## 3. How to help me
