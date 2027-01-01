@@ -25,7 +25,8 @@
 - [ ] Auto-ROI learned (both sides)
 - [ ] Test mail received by the client list (or mail intentionally off)
 - [ ] A few real or simulated defects checked with the client
-- [ ] Site file `sites/<site>.md` complete; REGISTER line updated
+- [ ] Client UI (port 8090, on by default for new installs since 2027-01-01): opens on the kiosk; agree with the client which plant PCs may open it (the Light/Clean buttons work only on the server itself until login exists); if only some PCs, close 8090 for the rest in the firewall
+- [ ] Site file `sites/<site>.md` complete; REGISTER line updated (the site chat keeps it; it is the master for this site)
 
 ## D. Site data sheet (copy into the site file)
 | Value | Value at this site |
@@ -39,3 +40,4 @@
 | Model package and version per side | |
 | DB name | |
 | Mail: on/off, recipients kept in the site settings (not here) | |
+| Client UI: port, which PCs may open it | |
